@@ -2,6 +2,10 @@
 
 一款简洁、轻量的原生安卓健身记录应用（Kotlin + Jetpack Compose + Material 3 + Room），专注于快速记录每个动作的重量与次数，并内置训练计划、人体发力肌群图例与 AI 健身教练。
 
+## 下载安装
+
+- 最新版 APK（Android 8.0+，约 1.3 MB）：[下载 FitLog-v1.4.1.apk](https://github.com/Owl-zzz/FitLog/raw/main/releases/FitLog-v1.4.1.apk)
+
 ## 核心功能
 
 - **极简训练记录**：动作快速切换、重量与次数并排步进输入、支持 `kg / lb` 切换、一键复制同组、可选备注与迷你组间休息计时器（`60s / 90s / 120s`）。
