@@ -1,0 +1,17 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local environment & IDE files
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Signing & keystores
+*.jks
+*.keystore
